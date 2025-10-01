@@ -8,5 +8,5 @@ python manage.py migrate
 python manage.py createsuperuser
 
 # بعد از هر تغییری در مدل‌ها
-python manage.py makemigrations
+python manage.py makemigrations  
 python manage.py migrate 
